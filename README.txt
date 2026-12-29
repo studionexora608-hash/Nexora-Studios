@@ -9,3 +9,4 @@ Para un portfolio educativo alojado en GitHub Pages:
 - Sube el contenido extraído a la raíz del repositorio (no el ZIP ni la carpeta contenedora).
 - En Settings > Pages, configura Deploy from a branch, main y / (root).
 - El enlace público que muestre GitHub será el de la demo.
+Versión 3.0 del portfolio educativo.
